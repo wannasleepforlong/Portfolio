@@ -18,6 +18,9 @@ Hey! I am Abhinav Painuli and this portfolio represents all my work in Data Scie
 
 ## ✉️Natural Language Processing
 
+- [SemRAG: Semantic Knowledge-Augmented RAG for Improved Question-Answering](https://github.com/wannasleepforlong/SemRAG)
+  - Built a full SemRAG system combining semantic chunking, vector + keyword hybrid search, and KG-based reasoning.
+  - 
 - [Conversational Document Assistant using RAG](https://github.com/wannasleepforlong/Conversational-Document-Assistant-using-RAG)
   - Built a RAG-based chatbot on pdf documents with Zephyr-7b, HuggingFace and ChromaDB.
 
@@ -142,6 +145,8 @@ Some of the codes I have tried to reproduce from ML and DL books and tutorials.
 ## 📄Research Papers  
 
 Research papers I haved tried to reproduce.  
+
+- [SemRAG: Semantic Knowledge-Augmented RAG for Improved Question-Answering](https://github.com/wannasleepforlong/SemRAG)
 
 - [Analysis of Anatomical Tracings of Lesions After Stroke](https://github.com/wannasleepforlong/Analysis-of-Anatomical-Tracings-of-Lesions-After-Stroke)
 
