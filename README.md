@@ -4,7 +4,7 @@ Hey! I am Abhinav Painuli and this portfolio represents all my work in Data Scie
 
 ## 🧑‍💼Internships
 
-- **Machine Learning Intern – BharatGen** *(Oct 2024 – Mar 2025, Remote)*  
+- **Machine Learning Intern – IIT Bombay** *(Oct 2024 – Mar 2025, Remote)*  
   - Fine-tuned multiple LLMs from Hugging Face for optimized performance on custom datasets.  
   - Developed multilingual ASR pipelines using IndicWav2Vec, IndicConformer, and IndicWhisper models with diarization, Voice Activity Detection (VAD), and XML generation.  
   - Built ASR error detection pipelines to correct segmentation errors, number mismatches, compound words, and underrepresented characters.  
