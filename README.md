@@ -12,6 +12,8 @@ Hey! I am Abhinav Painuli and this portfolio represents all my work in Data Scie
   - Generated embeddings for analyzing speakers and transcriptions across audio datasets.  
 
 ## 🕵️👩‍⚖️Agentic AI
+- [PeaceProject](https://github.com/wannasleepforlong/PeaceProject)
+  - Integrated live news, geopolitical tensions in the agentic swarm based prediction.
 - [Automated WhatsApp Agent LifeLift Coach](https://github.com/wannasleepforlong/Automated-WhatsApp-Agent-LifeLift-Coach/)
   - Built a smart Life Coach chatbot assistant with n8n, GPT-4.1 mini and Gemini 2.0 Flash-Lite.
 
